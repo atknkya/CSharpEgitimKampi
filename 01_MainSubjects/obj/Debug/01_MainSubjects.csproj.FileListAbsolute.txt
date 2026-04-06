@@ -1,0 +1,8 @@
+C:\Users\ataka\OneDrive\Masaüstü\Udemy_projeler\CSharpEgitimKampi\01_MainSubjects\bin\Debug\01_MainSubjects.exe.config
+C:\Users\ataka\OneDrive\Masaüstü\Udemy_projeler\CSharpEgitimKampi\01_MainSubjects\bin\Debug\01_MainSubjects.exe
+C:\Users\ataka\OneDrive\Masaüstü\Udemy_projeler\CSharpEgitimKampi\01_MainSubjects\bin\Debug\01_MainSubjects.pdb
+C:\Users\ataka\OneDrive\Masaüstü\Udemy_projeler\CSharpEgitimKampi\01_MainSubjects\obj\Debug\01_MainSubjects.csproj.AssemblyReference.cache
+C:\Users\ataka\OneDrive\Masaüstü\Udemy_projeler\CSharpEgitimKampi\01_MainSubjects\obj\Debug\01_MainSubjects.csproj.CoreCompileInputs.cache
+C:\Users\ataka\OneDrive\Masaüstü\Udemy_projeler\CSharpEgitimKampi\01_MainSubjects\obj\Debug\01_MainSubjects.exe
+C:\Users\ataka\OneDrive\Masaüstü\Udemy_projeler\CSharpEgitimKampi\01_MainSubjects\obj\Debug\01_MainSubjects.pdb
+C:\Users\ataka\OneDrive\Masaüstü\Udemy_projeler\CSharpEgitimKampi\01_MainSubjects\obj\Debug\01_MainSubjects.exe.config
